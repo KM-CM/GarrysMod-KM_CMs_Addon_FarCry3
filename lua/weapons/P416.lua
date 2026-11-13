@@ -29,7 +29,7 @@ SWEP.Primary_flSpreadY = .006
 SWEP.Primary_flDamage = 30
 SWEP.Primary_flDelay = 60 / 750
 
-SWEP.flRecoil = 1.5
+SWEP.flRecoil = 1.2
 
 SWEP.Slot = 2
 SWEP.Crosshair = "Rifle"

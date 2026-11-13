@@ -31,6 +31,9 @@ SWEP.bSniper = true
 SWEP.WPN_SPRINT = WPN_SNIPER
 SWEP.WPN_SHOOT = WPN_SNIPER
 
+SWEP.flViewModelFoV = 50
+SWEP.flViewModelX = -3
+
 SWEP.flZoomFoVMin = 20
 SWEP.flZoomFoVMax = 6
 SWEP.flCustomZoomFoV = SWEP.flZoomFoVMin

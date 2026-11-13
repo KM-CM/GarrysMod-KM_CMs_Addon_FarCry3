@@ -118,7 +118,7 @@ sound.Add {
 }
 
 sound.Add {
-	name = "VaasPirateAssaulterAttackingTaunt",
+	name = "VaasPirateAssaulterAttackingBulletTaunt",
 	channel = CHAN_VOICE,
 	level = 140,
 	pitch = 100,
@@ -190,7 +190,7 @@ sound.Add {
 	}
 }
 
-if !SERVER then return end
+if CLIENT then return end
 
 // Don't forget they're dumbasses
 ENT.Moving_WEAPON_STANCE = WEAPON_STANCE_HIP
@@ -204,11 +204,15 @@ function ENT:DLG_Pinned()
 	return BaseClass.DLG_Pinned( self, MyTable )
 end
 function ENT:DLG_Advancing() self:EmitSound "VaasPirateAssaulterAdvancing" end
-function ENT:DLG_FiringAtAnExposedTarget() self:EmitSound "VaasPirateAssaulterAttackingTaunt" end
-function ENT:DLG_Suppressing() self:EmitSound "VaasPirateAssaulterAttackingTaunt" end
+function ENT:DLG_FiringAtAnExposedTarget() self:EmitSound "VaasPirateAssaulterAttackingBulletTaunt" end
+function ENT:DLG_Suppressing() self:EmitSound "VaasPirateAssaulterAttackingBulletTaunt" end
 function ENT:DLG_Charge() self:EmitSound "VaasPirateAssaulterCharge" BaseClass.DLG_Charge( self ) end
 function ENT:DLG_Spot() self:EmitSound "VaasPirateAssaulterSpot" end
 function ENT:DLG_Startle() self:EmitSound "VaasPirateAssaulterStartle" end
+
+function ENT:DLG_AttackingBulletTaunt( MyTable )
+	MyTable.EmitSentence( self, { sSound = "VaasPirateAssaulterAttackingBulletTaunt" }, MyTable )
+end
 
 function ENT:Initialize()
 	self:SetModel( "models/player/fc3pirate_" .. math.random( 1, 10 ) .. ".mdl" )

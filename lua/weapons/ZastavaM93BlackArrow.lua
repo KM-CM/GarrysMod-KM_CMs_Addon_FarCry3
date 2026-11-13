@@ -14,7 +14,9 @@ function SWEP:Deploy()
 	local pViewModel = pOwner.GetViewModel
 	if pViewModel then
 		pViewModel = pViewModel( pOwner )
-		if IsValid( pViewModel ) then pViewModel:SetColor( self:GetColor() ) pViewModel:SetBodygroup( 1, 2 ) end
+		timer.Simple( engine.TickInterval(), function()
+			if IsValid( pViewModel ) then pViewModel:SetColor( self:GetColor() ) pViewModel:SetBodygroup( 1, 2 ) end
+		end )
 	end
 	return BaseClass.Deploy( self )
 end
