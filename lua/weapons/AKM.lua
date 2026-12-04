@@ -3,7 +3,7 @@
 // I cannot really do anything about the sound without Buu342, as I don't have Far Cry 3 installed, nor do I know how to rip sounds."
 // and this still affects this. BUT! The AK has a much simpler sound, and this recreation sounds good enough.
 
-DEFINE_BASECLASS "BaseBulletWeapon"
+DEFINE_BASECLASS "BaseBulletWeapon_DEPRECATED"
 
 SWEP.Category = "Assault Rifles"
 SWEP.PrintName = "#AKM"
@@ -37,7 +37,7 @@ SWEP.__VIEWMODEL_FULLY_MODELED__ = true
 SWEP.flSwayStabilizer = .7
 SWEP.flAimSway = .05
 SWEP.flViewModelX = -3.5
-SWEP.flIronsightCloseness = -1.7
+SWEP.flIronsightCloseness = -3
 
 function SWEP:GetReloadActivity( bOneInTheChamber ) return bOneInTheChamber && ACT_VM_RELOAD || ACT_VM_RELOAD_EMPTY end
 

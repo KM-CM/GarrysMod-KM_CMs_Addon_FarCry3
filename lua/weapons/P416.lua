@@ -1,7 +1,7 @@
 // NOTE: Dunia II most likely uses looping gunfire sounds, I have no idea. This is why this P416 sounds shit.
 // I cannot really do anything about the sound without Buu342, as I don't have Far Cry 3 installed, nor do I know how to rip sounds.
 
-DEFINE_BASECLASS "BaseBulletWeapon"
+DEFINE_BASECLASS "BaseBulletWeapon_DEPRECATED"
 
 SWEP.Category = "Assault Rifles"
 SWEP.PrintName = "#P416"

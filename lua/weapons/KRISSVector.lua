@@ -1,4 +1,4 @@
-DEFINE_BASECLASS "BaseBulletWeapon"
+DEFINE_BASECLASS "BaseBulletWeapon_DEPRECATED"
 
 SWEP.Category = "Submachine Guns"
 SWEP.PrintName = "#KRISSVector"
@@ -17,6 +17,7 @@ SWEP.DrawAmmo = true
 SWEP.Crosshair = "SubmachineGun"
 SWEP.sAimSound = "BaseWeapon_Aim_SubmachineGun"
 SWEP.sHoldType = "SMG"
+SWEP.flAimShoot = 12
 
 SWEP.WPN_SHOOT = WPN_SUBMACHINEGUN
 

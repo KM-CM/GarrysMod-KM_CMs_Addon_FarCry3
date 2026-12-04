@@ -177,19 +177,6 @@ sound.Add {
 	}
 }
 
-// UNUSED
-sound.Add {
-	name = "VaasPirateAssaulterGetHim",
-	channel = CHAN_VOICE,
-	level = 140,
-	pitch = 100,
-	sound = {
-		"VaasPirate/Assaulter/ComeOnLetsGetHim.wav",
-		"VaasPirate/Assaulter/ComeOnLetsGetHim2.wav",
-		"VaasPirate/Assaulter/GetHimComeOn.wav"
-	}
-}
-
 if CLIENT then return end
 
 // Don't forget they're dumbasses
