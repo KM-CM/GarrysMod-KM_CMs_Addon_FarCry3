@@ -29,7 +29,7 @@ SWEP.sAimSound = "BaseWeapon_Aim_Pistol"
 SWEP.sHoldType = "Pistol"
 SWEP.__VIEWMODEL_FULLY_MODELED__ = true
 SWEP.flSwayStabilizer = .5
-SWEP.ViewModelFOV = 50
+SWEP.flViewModelFoV = 45
 
 sound.Add {
 	name = "ColtM1911Shot",

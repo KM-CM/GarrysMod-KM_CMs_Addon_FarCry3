@@ -37,7 +37,9 @@ SWEP.__VIEWMODEL_FULLY_MODELED__ = true
 SWEP.flSwayStabilizer = .7
 SWEP.flAimSway = .05
 SWEP.flViewModelX = -3.5
-SWEP.flIronsightCloseness = -3
+SWEP.flAimShoot = 1.5
+SWEP.flIronsightCloseness = -.5
+SWEP.bPreventIronsightReloads = true
 
 function SWEP:GetReloadActivity( bOneInTheChamber ) return bOneInTheChamber && ACT_VM_RELOAD || ACT_VM_RELOAD_EMPTY end
 
