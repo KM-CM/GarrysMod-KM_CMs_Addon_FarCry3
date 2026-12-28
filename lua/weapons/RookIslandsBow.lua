@@ -140,7 +140,7 @@ function SWEP:GatherCrosshairSpread( MyTable, bForceIdentical )
 	if v then flSpreadX = v end
 	local v = MyTable.Primary_flSpreadY
 	if v then flSpreadY = v end
-	local flInaccuracy = MyTable.flCrosshairInAccuracy * ( MyTable.vViewModelAim && MyTable.flAimMultiplier || 1 )
+	local flInaccuracy = MyTable.flCrosshairInaccuracy * ( MyTable.vViewModelAim && MyTable.flAimMultiplier || 1 )
 	local f = MyTable.m_flPullBackEnd
 	if f then
 		if CurTime() <= f then
