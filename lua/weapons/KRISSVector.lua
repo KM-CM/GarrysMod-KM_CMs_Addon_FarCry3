@@ -17,7 +17,8 @@ SWEP.DrawAmmo = true
 SWEP.Crosshair = "SubmachineGun"
 SWEP.sAimSound = "BaseWeapon_Aim_SubmachineGun"
 SWEP.sHoldType = "SMG"
-SWEP.flAimShoot = 12
+SWEP.flAimShoot = 7
+SWEP.flAimShootHip = 6
 
 SWEP.WPN_SHOOT = WPN_SUBMACHINEGUN
 

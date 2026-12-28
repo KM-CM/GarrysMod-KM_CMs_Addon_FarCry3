@@ -37,7 +37,7 @@ SWEP.__VIEWMODEL_FULLY_MODELED__ = true
 SWEP.flSwayStabilizer = .7
 SWEP.flAimSway = .05
 SWEP.flViewModelX = -3.5
-SWEP.flAimShoot = 1.5
+SWEP.flAimShoot = 1
 SWEP.flIronsightCloseness = -.5
 SWEP.bPreventIronsightReloads = true
 
